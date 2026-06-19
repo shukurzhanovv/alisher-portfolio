@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  
+  --color-surface-bg: #101415;
+  --color-surface-dim: #101415;
+  --color-surface-bright: #363a3b;
+  --color-surface-container-lowest: #0b0f10;
+  --color-surface-container-low: #191c1e;
+  --color-surface-container: #1d2022;
+  --color-surface-container-high: #272a2c;
+  --color-surface-container-highest: #323537;
+  --color-on-surface: #e0e3e5;
+  --color-on-surface-variant: #c6c6cd;
+  
+  --color-primary: #bec6e0;
+  --color-on-primary: #283044;
+  --color-primary-container: #0f172a;
+  --color-on-primary-container: #798098;
+  
+  --color-secondary-accent: #8b5cf6;
+  --color-tertiary-accent: #06b6d4;
+  --color-neon-purple: #c4abff;
+  --color-neon-cyan: #4cd7f6;
+}
+
+/* Custom layout enhancements for absolute fidelity to Stitch specifications */
+html, body {
+  background-color: #101415;
+  color: #e0e3e5;
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Glassmorphism scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #101415;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Custom Circuit trace flow path keyframe animation */
+@keyframes circuit-run {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  5% {
+    opacity: 1;
+  }
+  24% {
+    transform: translate(120px, 0);
+  }
+  32% {
+    transform: translate(160px, 40px);
+  }
+  64% {
+    transform: translate(320px, 40px);
+  }
+  72% {
+    transform: translate(360px, 80px);
+  }
+  95% {
+    transform: translate(500px, 80px);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(500px, 80px);
+    opacity: 0;
+  }
+}
+
+

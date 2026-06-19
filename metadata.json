@@ -1,0 +1,6 @@
+{
+  "name": "Azamat Portfolio",
+  "description": "Obsidian Neon based full-stack developer portfolio exported from Stitch, featuring dynamic custom theme shifting, multi-avatar switcher, performance playground models, and interactive project cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
